@@ -70,6 +70,25 @@ was resampled to the hour first.
 
 ---
 
+### ⭐ [What the Stars Don't Say](https://github.com/MUsama2026/olist-review-sentiment-azure)
+
+*A star rating tells you a customer was unhappy. What does the comment tell you?*
+
+Ran **Azure AI Language** over 2,500 Brazilian Portuguese reviews to test a finding from my
+earlier Brazil analysis against the text rather than the ratings. A delivery one day late
+takes negative language from **27% to 69%** of reviews — but a month late barely moves it
+further, while the star rating keeps falling. The text is a switch, the rating is a dial.
+Also found disagreement runs one way: 1-star reviews are **2.4× more likely** to contain
+positive language than the reverse, because customers punish the seller while praising the
+product.
+
+![Azure AI Language](https://img.shields.io/badge/Azure%20AI%20Language-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-8E44AD?style=for-the-badge)
+
+---
+
 ### 🌎 [Brazil Market Entry Analysis](https://github.com/MUsama2026/brazil-market-entry-analysis)
 
 *Should a premium tech retailer expand into Brazil through an existing marketplace partner?*
