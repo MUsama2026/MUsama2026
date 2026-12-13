@@ -28,6 +28,7 @@ cannot be trusted to say.
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
 
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Azure AI Language](https://img.shields.io/badge/Azure%20AI%20Language-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Data Factory](https://img.shields.io/badge/Data%20Factory-0062AD?style=for-the-badge)
 ![Synapse Spark](https://img.shields.io/badge/Synapse%20Spark-1F6FEB?style=for-the-badge&logo=apachespark&logoColor=white)
 ![Parquet](https://img.shields.io/badge/Parquet-50ABF1?style=for-the-badge&logo=apacheparquet&logoColor=white)
@@ -38,6 +39,7 @@ cannot be trusted to say.
 ![seaborn](https://img.shields.io/badge/seaborn-4C72B0?style=for-the-badge)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-8E44AD?style=for-the-badge)
 
 **Also:** statistical testing (chi-square, A/B design), database normalisation, medallion
 architecture, data cleaning pipelines, dashboard design
