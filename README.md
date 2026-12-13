@@ -1,6 +1,6 @@
-# Hi, I'm Usama 👋
-
-### Data scientist — I like the questions where the honest answer is "not quite"
+<p align="center">
+  <img src="assets/hero.gif" alt="whoami — Usama, data scientist based in Germany. I like the questions where the honest answer is 'not quite'." width="900">
+</p>
 
 I work mostly in SQL and Python, and what I enjoy is the part before the chart: deciding
 what the data can actually support. In one project that meant telling the board their
@@ -14,33 +14,61 @@ cannot be trusted to say.
 
 - 🌍 Based in Essen, Germany
 - 🌱 Finishing a WBS data science and AI bootcamp
-- 🔭 Building toward ML and GenAI — currently working through IBM Generative AI professional Certificate
-- 💬 Happy to talk about SQL, python, experimental design, database modelling, ML, or GenAI
+- 🔭 Building toward ML and GenAI — currently working through the IBM Generative AI Professional Certificate
+- 💬 Happy to talk about SQL, Python, experimental design, data pipelines, database modelling, ML, or GenAI
 
 ---
 
 ## 🛠 Tech I work with
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
-![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
 
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=flat-square&logo=looker&logoColor=white)
-![seaborn](https://img.shields.io/badge/seaborn-4C72B0?style=flat-square)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Data Factory](https://img.shields.io/badge/Data%20Factory-0062AD?style=for-the-badge)
+![Synapse Spark](https://img.shields.io/badge/Synapse%20Spark-1F6FEB?style=for-the-badge&logo=apachespark&logoColor=white)
+![Parquet](https://img.shields.io/badge/Parquet-50ABF1?style=for-the-badge&logo=apacheparquet&logoColor=white)
 
-**Also:** statistical testing (chi-square, A/B design), database normalisation, data cleaning pipelines, dashboard design
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
+![seaborn](https://img.shields.io/badge/seaborn-4C72B0?style=for-the-badge)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+**Also:** statistical testing (chi-square, A/B design), database normalisation, medallion
+architecture, data cleaning pipelines, dashboard design
 
 **Currently going deeper:** `machine learning` · `scikit-learn` · `LLMs` · `RAG` · `NLP` · `prompt engineering`
 
 ---
 
 ## 📊 Projects
+
+### 🐝 [BeeHaven — Medallion Data Pipeline on Azure](https://github.com/MUsama2026/beehaven-azure-data-pipeline)
+
+*Do bees fly more when it's warm — and can the raw data even answer that?*
+
+An end-to-end pipeline turning **2.5 million beehive sensor readings** into one hourly
+table joined to German weather service observations. Orchestrated in Data Factory,
+transformed in Synapse Spark, bronze → silver → gold, with the factory itself committed
+as ARM templates. The engineering was all in the things that look fine and aren't:
+timestamps were **local German time**, so a naive join silently paired every reading with
+weather from two hours away; direction was encoded as the *sign* of a number, so the
+duplicate rows were real and `drop_duplicates()` would have deleted half the arrivals;
+and the obvious join produced **1.27M rows with weather null 98% of the time** until flow
+was resampled to the hour first.
+
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Data Factory](https://img.shields.io/badge/Data%20Factory-0062AD?style=for-the-badge)
+![Synapse Spark](https://img.shields.io/badge/Synapse%20Spark-1F6FEB?style=for-the-badge&logo=apachespark&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Parquet](https://img.shields.io/badge/Parquet-50ABF1?style=for-the-badge&logo=apacheparquet&logoColor=white)
+
+---
 
 ### 🌎 [Brazil Market Entry Analysis](https://github.com/MUsama2026/brazil-market-entry-analysis)
 
@@ -53,7 +81,9 @@ and that delayed orders took ~31 days instead of ~11 — dropping the average re
 score from 4.13 to 2.61. Recommended a regional pilot with delivery SLAs rather than
 the full national launch that was on the table.
 
-`SQL` · `MySQL` · `Tableau`
+![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 
 ---
 
@@ -67,7 +97,10 @@ up:** the drop they were worried about is explained by ordinary seasonality and 
 incomplete final quarter. Recommended keeping discounts, but varying depth by category,
 since sensitivity ranges from strong in Chargers & Cables to almost none in Storage.
 
-`Python` · `pandas` · `seaborn` · `Tableau`
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![seaborn](https://img.shields.io/badge/seaborn-4C72B0?style=for-the-badge)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 
 ---
 
@@ -81,7 +114,9 @@ pairwise comparisons. Red buttons performed significantly worse on every compari
 but the two leading variants were **statistically indistinguishable** (p = 0.465), so
 the honest answer was that there is no winner, despite one having the higher raw CTR.
 
-`Python` · `statistics` · `hypothesis testing`
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Statistics](https://img.shields.io/badge/Statistics-4C72B0?style=for-the-badge)
+![Hypothesis Testing](https://img.shields.io/badge/Hypothesis%20Testing-8E44AD?style=for-the-badge)
 
 ---
 
@@ -95,13 +130,16 @@ one for friends who can browse and request books. Includes a rule-based chatbot 
 answers from the database and runs with no API key, backed by 27 tests that pass with
 MySQL switched off.
 
-`MySQL` · `SQLAlchemy` · `Streamlit` · `Python`
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ---
 
 ## 📫 Find me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/dr-muhammad-usama-b3b909208)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:muhammadusamawakil@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dr-muhammad-usama-b3b909208)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammadusamawakil@gmail.com)
 
 Thanks for stopping by.
