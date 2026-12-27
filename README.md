@@ -55,7 +55,11 @@ architecture, data cleaning pipelines, dashboard design
 
 *Can you learn Python by predicting what a robot will do next?*
 
-**[▶ Play it in your browser](https://musama2026.github.io/parcel-robot/)** (free, no login)
+<h2 align="center">
+  <a href="https://musama2026.github.io/parcel-robot/">🎮 Play the game here</a>
+</h2>
+
+<p align="center">Free, no login</p>
 
 A browser game for Python beginners, based on the PCEP exam topics: fill the gaps in the
 robot's code, predict the result, then watch it run line by line. It has **26 levels, 200
