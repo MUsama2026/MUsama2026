@@ -13,6 +13,7 @@ same instinct applied to models rather than queries: knowing what a result can a
 cannot be trusted to say.
 
 - 🌍 Based in Essen, Germany
+- 🎮 Newest project: [Parcel Robot](https://musama2026.github.io/parcel-robot/), a free browser game that teaches Python
 - 🌱 Finishing a WBS data science and AI bootcamp
 - 🔭 Building toward ML and GenAI — currently working through the IBM Generative AI Professional Certificate
 - 💬 Happy to talk about SQL, Python, experimental design, data pipelines, database modelling, ML, or GenAI
@@ -49,6 +50,27 @@ architecture, data cleaning pipelines, dashboard design
 ---
 
 ## 📊 Projects
+
+### 🤖 [Parcel Robot: Learn Python by Playing](https://github.com/MUsama2026/parcel-robot)
+
+*Can you learn Python by predicting what a robot will do next?*
+
+**[▶ Play it in your browser](https://musama2026.github.io/parcel-robot/)** (free, no login)
+
+A browser game for Python beginners, based on the PCEP exam topics: fill the gaps in the
+robot's code, predict the result, then watch it run line by line. It has **26 levels, 200
+practice questions, 5 boss fights and a final exam**. The part I cared about was whether
+the game can be trusted to teach: the code in the questions was run in **real Python** to
+confirm the answers. Practice adapts to weak areas, but an early version drew 9 of 12 boss
+questions from a single skill, so one skill is now capped at 40%. The idea, game design
+decisions and play-testing are mine; the code was built with an AI assistant (Claude).
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Game Design](https://img.shields.io/badge/Game%20Design-F4775A?style=for-the-badge)
+![Built with AI](https://img.shields.io/badge/Built%20with%20AI-8E44AD?style=for-the-badge)
+
+---
 
 ### 🐝 [BeeHaven — Medallion Data Pipeline on Azure](https://github.com/MUsama2026/beehaven-azure-data-pipeline)
 
