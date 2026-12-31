@@ -13,7 +13,7 @@ same instinct applied to models rather than queries: knowing what a result can a
 cannot be trusted to say.
 
 - 🌍 Based in Essen, Germany
-- 🎮 Newest project: [Parcel Robot](https://musama2026.github.io/parcel-robot/), a free browser game that teaches Python
+- 🎮 Newest projects: two free 3D browser games, [Parcel Robot](https://musama2026.github.io/parcel-robot/) for Python and [Data City](https://musama2026.github.io/data-city/) for Azure data basics
 - 🌱 Finishing a WBS data science and AI bootcamp
 - 🔭 Building toward ML and GenAI — currently working through the IBM Generative AI Professional Certificate
 - 💬 Happy to talk about SQL, Python, experimental design, data pipelines, database modelling, ML, or GenAI
@@ -61,7 +61,7 @@ architecture, data cleaning pipelines, dashboard design
 
 <p align="center">Free, no login</p>
 
-A browser game for Python beginners, based on the PCEP exam topics: fill the gaps in the
+A 3D browser game for Python beginners, based on the PCEP exam topics: fill the gaps in the
 robot's code, predict the result, then watch it run line by line. It has **26 levels, 200
 practice questions, 5 boss fights and a final exam**. The part I cared about was whether
 the game can be trusted to teach: the code in the questions was run in **real Python** to
@@ -72,6 +72,31 @@ decisions and play-testing are mine; the code was built with an AI assistant (Cl
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Game Design](https://img.shields.io/badge/Game%20Design-F4775A?style=for-the-badge)
+![Built with AI](https://img.shields.io/badge/Built%20with%20AI-8E44AD?style=for-the-badge)
+
+---
+
+### 🏙️ [Data City: Azure Data Basics as a Detective Game](https://github.com/MUsama2026/data-city)
+
+*Which place is right for this data, and what do the clues say?*
+
+<h2 align="center">
+  <a href="https://musama2026.github.io/data-city/">🎮 Play the game here</a>
+</h2>
+
+<p align="center">Free, no login</p>
+
+A 3D browser game for the DP-900 (Azure Data Fundamentals) topics: read the clues, choose
+where the data belongs, then watch the robot deliver it. It has **4 districts, 20 cases, 200
+questions and a practice exam**. In **178 questions a moving 3D scene** shows the idea behind
+the answer, such as SQL tables, pipelines or charts. A report shows the result for every
+skill, and practice sessions ask more about weak areas. The idea, game design decisions and
+play-testing are mine; the code was built with an AI assistant (Claude).
+
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![three.js](https://img.shields.io/badge/three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
 ![Built with AI](https://img.shields.io/badge/Built%20with%20AI-8E44AD?style=for-the-badge)
 
 ---
